@@ -1,0 +1,397 @@
+Array Programming
+Pavan Sr
+
+
+
+=====================(7/OCT/2025)=======================
+6 programs (package-array programming)
+
+====================(8/OCT/2025)=========================
+Copy of Array Elements
+
+1. WAP TO FIND to copy the elements present in the given array into a new array(corresponding INDEX )
+2. WAP TO FIND TO COPY THE ELEMENTS PRESENT IN THE GIVEN ARRAY INTO A NEW ARRAY IN REVERSE ORDER(INDEX NOT CORRESPONDING)
+
+3. WAP TO COPY ONLY THE EVEN ELEMENTS PRESENT IN THE GIVEN ARRY TO NEW ARRAY
+	Test Case 1:
+		i/p: arr[] = {1,2,3,4,5,6}
+		o/p: newArray [] ={2,4,6}
+
+	Test Case 2:
+		i/p: arr[] = {1,3,5,7}
+		o/p: no even elements in the given array....
+
+
+4. WAP TO COPY ONLY THE Prime ELEMENTS PRESENT IN THE GIVEN ARRY TO NEW ARRAY
+	Test Case 1:
+		i/p: arr[] = {1,2,3,4,5,6}
+		o/p: newArray [] ={2,3,5}
+
+	Test Case 2:
+		i/p: arr[] = {4,6,8}
+		o/p: no prime elements in the given array...
+
+
+===========(9/OCT/25)==============
+
+MERGING ARRAY'S
+
+5. WAP TO merge two array's(2 for loops)
+6. WAP merge three arrays into single array
+7. WAP merge only even elements present in the 2 given arrays into single array
+  i/p: 
+	a -[10,5,6,8];
+	b- [2,9,5];
+  o/p:
+	c - [10,6,8,2];
+
+8. WAP to merge only prime elements present in the 2 given arrays into single array
+9. WAP to merge only prime elements present in the 3 given arrays into single array
+	I/P: 
+		a - [10,5,6,8]
+		b - [2,9,5]
+		c - [7,9,12,4]
+
+	O/P:
+		d - [5,2,5,7]
+
+
+=================(10/Oct/25)=================
+
+Rotation Of Array Elements
+
+Left Rotation
+def: 
+ * left rotation means rotating anti clockwise.
+ * In left rotation all the array elements other than the 0th index element will move or shift one step towards the left side and 0th 	index element will move or shift to the last index.
+   + diagram
+
+
+
+10. WAP TO ROTATE THE ELEMENTS TO THE LEFT SIDE OF THE ARRAY.(ONCE)
+11. WAP TO ROTATE THE ELEMENTS TO THE LEFT SIDE OF THE ARRAY.(N TIMES)
+
+Right Rotation
+DEF:
+12.WAP TO ROTATE THE ELEMENTS TO THE RIGHT SIDE OF THE ARRAY.(ONCE)
+13. WAP TO ROTATE THE ELEMENTS TO THE RIGHT SIDE OF THE ARRAY.(N TIMES)
+
+14. WAP FOR THE BELOW REQUIREMENT
+	1. Given an Array of Integer elements
+	2. Copy all the Even Elements present in the given array into a new array.
+	3. Left Rotate the new array n times
+
+15. WAP FOR THE BELOW REQUIREMENT
+	1. Given two Array's of integer elements.
+	2. Copy all the prime elements present in the given 2 array's into a new array.
+	3. Right Rotate the new array n times.
+
+
+
+======================(11/OCT/2025)=============================
+
+SORTING of Array Elements
+
+16. WAP TO SORT THE GIVEN ARRAY ELEMENTS IN ASCENDING ORDER.
+	(numeric logic - iterative and comparative approach)
+
+17. WAP TO SORT THE GIVEN ARRAY ELEMENTS IN ASCENDING ORDER.
+	(swap without using third variable)
+
+18. WAP TO SORT THE GIVEN ARRAY ELEMENTS IN DESCENDING ORDER.
+	(numeric logic - iterative and comparative approach)
+
+19. WAP TO SORT THE GIVEN ARRAY ELEMENTS IN DESCENDING ORDER.
+	(swap without using third variable)
+
+
+20. WAP FOR THE BELOW REQUIREMENT
+	1. Given an array of Integer Elements
+	2. Copy all even elements present in the given array
+	3. Sort the new Array Elements in Ascending Order
+ 
+21. WAP FOR THE BELOW REQUIREMENT
+	1. GIVEN 2 ARRAY'S of Integer Elements 
+	2. Sort the first Array in Ascending Order
+	3. Sort the second Array in Descending Order
+	4. Merge the Sorted Array's into a Single Array
+
+
+======================(13/OCT/2025)=============================
+
+SPLITTING OF AN ARRAY
+
+
+22. WAP TO SPLIT THE GIVEN ARRAY INTO TWO HALF'S.(BASE)
+23. WAP TO SPLIT THE GIVEN ARRAY INTO TWO SUB ARRAY'S , 
+	WHERE THE FIRST SUB ARRAY SHOULD HAVE THE EVEN ELEMENTS AND 
+	SECOND SUB ARRAY SHOULD HAVE THE ODD ELEMENTS PRESENT IN THE GIVEN ARRAY.
+	
+	Test Case 1: 
+		i/p: int [] a={2,5,7,9,6,8};
+		o/p: subArray1 = {2,6,8};
+		     subArray2 = {5,7,9};
+
+
+24. WAP FOR THE BELOW REQUIREMENT
+	1. Given an Array of Integer Elements
+	2. Split the given Array into 2 sub Array's
+	    where first subArray should have the Even Elements 
+	    second subArray should have the Odd Elements
+	3. Sort the first Sub Array in Ascending Order
+	4. Sort the second Sub Array in Descending Order
+	5. Print all the Elements of the first subArray and the second subArray. 
+
+
+
+======================(14/OCT/2025)=============================
+
+25. WAP FOR THE BELOW REQUIREMENT 
+	1. Given an Array of Integer elements
+	2. Split the given Array into two halves.
+	3. Sort the first subarray in Descending Order and Second Subarray in Ascending Order.
+	4. Merge the first subarray and the second subarray.
+	5. Print all the elements after Merging.
+	6. Perform Rotation on Merged Array.
+		- Ask the user to choose the type of Rotation 
+			and how many rotations to be performed.
+	7. Print all the elements after rotation.
+
+
+26. WAP TO SORT ONLY THE EVEN ELEMENTS PRESENT IN THE GIVEN ARRAY IN THE ASCENDING ORDER
+
+	TEST CASE
+		I/P : {8,5,3,6,2,7,4};
+		O/P : {2,5,3,4,6,7,8};
+
+27. WAP TO SORT ONLY THE PRIME ELEMENTS PRESENT IN THE GIVEN ARRAY IN THE DESCENDING ORDER
+
+	TEST CASE
+		I/P : {9,5,3,6,2,7,1};
+		O/P : {9,7,5,6,3,2,1};
+
+
+
+======================(15/OCT/2025)=============================
+
+28. WAP TO SHIFT ALL THE 0's PRESENT IN THE GIVEN ARRAY TO THE END OF THE ARRAY.
+	(use rotation concept)
+	Test Case1 :
+		I/P1 : arr = {1,0,4,5,0,9,0,2}
+		O/P : arr = {1,4,5,9,2,0,0,0}
+
+	Test Case 2:
+		I/P2 : arr = {1,0,0,4,5,0,0,9,0,2}
+		O/P : arr = {1,4,5,9,2,0,0,0,0,0}
+
+
+29. WAP TO SHIFT THE ALL THE EVEN ELEMENTS PRESENT IN THE  GIVEN ARRAY TO THE END OF THE ARRAY
+	using left rotation.
+
+----------------------------------------------------------
+
+Array Duplicates
+
+30. WAP TO REMOVE ALL THE DUPLICATE ELEMENTS PRESENT IN THE GIVEN ARRAY.
+	Test Case:
+		i/p: {1,5,4,1,4,3,6}
+		o/p: {1,5,4,3,6}
+
+
+======================(16/OCT/2025)=============================
+
+31. WAP TO REMOVE ONLY EVEN DUPLICATES ELEMENTS PRESENT IN THE GIVEN ARRAY.
+
+	Test Case 1:
+		i/p: {2,3,5,1,2,4,6,1,5,4}
+		o/p: {2,3,5,1,4,6,1,5}
+
+	Test Case 2:
+		i/p: {2,3,3,4,1,6}
+		o/p: No Even Duplicate Elements
+
+32. WAP TO FIND THE FREQUENCY OF EACH ELEMENT PRESENT IN THE GIVEN ARRY.
+	(iterative approach)
+	
+	Def : Frequency of an element means how many times an element present in the given array.
+	Test Case 
+		i/p: {2,5,2,9,5,2};
+		o/p: 
+			element 2 -> Frequency 3
+			element 5 -> Frequency 2
+			element 9 -> Frequency 1
+
+
+
+33. WAP TO FIND THE FREQUENCY OF ONLY THE EVEN ELEMENTS PRESENT IN THE GIVEN ARRAY.
+34. WAP TO FIND THE FREQUENCY OF ONLY THE PRIME ELEMENTS PRESENT IN THE GIVEN ARRAY.
+35. WAP TO REMOVE ONLY THE PRIME DUPLICATES PRESENT IN THE GIVEN ARRAY.    (check program this)
+
+
+36. WAP TO PRINT ONLY THE DUPLICATE ELEMENTS
+
+	TEST CASE 1 : 
+		I/P: {2,5,2,9,5,2};
+		O/P: 2
+		     5
+
+	TEST CASE 2 : 
+		I/P: {1,2,3,4,5;
+		O/P: No Duplicate Elements
+
+37. WAP TO PRINT ALL THE UNIQUE ELEMENTS(check program)
+
+	TEST CASE 1 : 
+		I/P: {1,2,4,1,5,2};
+		O/P: 4
+		     5
+
+	TEST CASE 2 : 
+		I/P: {1,2,3,4,5};
+		O/P: No Unique Elements
+
+
+38. WAP to find the first non repeated element in the given Array.
+39. WAP TO CHECK HOW MANY ELEMENTS ARE TO BE REMOVED TO MAKE THE ARRAY FILLED WITH UNIQUE ELEMENTS. (check)
+40. WAP TO FIND OR PRINT THE COMMON ELEMENTS PRESENT IN THE TWO GIVEN ARRAYS.
+
+MERGE TWO ARRAYS + REMOVE DUPLICTAES
+MERGE TWO ARRAYS + FREQUENCY 
+
+
+======================(17/OCT/2025)=============================
+
+41. WAP TO FIND THE LARGEST ELEMENT PRESENT IN THE GIVEN ARRAY.
+
+42. WAP TO FIND THE nth LARGEST ELEMENT PRESENT IN THE GIVEN ARRAY.
+
+
+	Test Case 1: 
+		i/p: {2,7,4,8,1,5}
+		n = 2
+		o/p: The 2th largest value : 7
+
+	Test Case 2: 
+		i/p: {2,7,4,8,1,5}   // out of index
+		n = 9
+		O/p: No largest Element found for the given 9
+
+	Test Case 3: 
+		i/p: {2,7,4,4,8,7,5,1};  // duplicates
+		n = 2
+		O/P: The 4th largest value : 4
+
+
+	Test Case 4: 
+		i/p: {2,7,4,8,5,1,0}  // zero is also included
+		n = 7
+		o/p: The 7th largest value : 0
+
+	Test Case 5: 
+		i/p: {2, 7, 4, 8, 5, 1, 0, -2, -6, -10}  // zero & negative are also included
+		n = 8
+		o/p: The 7th largest value : -2
+
+
+43. WAP TO FIND THE SMALLEST ELEMENT IN THE GIVEN ARRAY
+44.  WAP TO FIND THE nth SMALLEST ELEMENT IN THE GIVEN ARRAY
+
+
+Combination
+
+45. WAP TO MERGE TWO ARRAY'S and 
+	find the largest element and smallest element in the third array
+
+46. GIVEN TWO ARRAY'S OF INTEGER ELEMENTS
+	AND MERGE THE LARGEST AND SMALLEST ELEMENT OF THE TWO ARRAY'S.
+
+47. WAP TO FIND THE LARGEST EVEN ELEMENT IN THE GIVEN ARRAY.
+
+48. WAP TO FIND THE LARGEST Prime ELEMENT IN THE GIVEN ARRAY.
+
+49. WAP TO FIND THE SUM OF THE LARGEST PRIME ELEMENT AND SMALLEST PRIME ELEMENT. 
+
+
+======================(18/OCT/2025)=============================
+
+ADVANCE LEVEL 2
+
+50 .WAP TO REPLACE EVERY ELEMENT WITH THE GREATEST ELEMENT TOWARDS THE 
+	RIGHT SIDE AND REPLACE THE LAST ELEMENT WITH -1.
+
+	TEST CASE 1 : 
+		I/P: [2,4,7,5,1,6,3]
+		O/P: [7,7,7,6,6,6,-1]
+
+	TEST CASE 2 : 
+		I/P: [9,8,7,6,5,4]
+		O/P: [9,8,7,6,5,-1]
+
+
+
+
+51. WAP TO FIND THE ALL THE POSSIBLE PAIRS WHOSE SUM IS EQUAL TO GIVEN VALUE
+	
+	TEST CASE 1: 
+		I/P: {2,4,7,5,1,6,3}
+			SUM = 7
+
+		O/P: (2,5)
+		      (4,3)
+			(1,6)     --> test case if no pairs
+
+
+
+	
+
+52. WAP TO PRINT THE LEADER ELEMENTS PRESENT IN THE GIVEN ARRAY
+
+	LEADER ELEMENTS : If the elements is greater than all its right elements
+	
+	Test Case :
+		i/p: [8,4,7,5,1,6,3,2];
+
+		o/p : LEADER ELEMENTS
+			8
+			7
+			6	
+			3
+			2
+
+
+53. WAP TO FIND THE MAXIMUM PRODUCT OF THE TWO INTEGERS PRESENT IN THE GIVEN ARRAY
+
+	Test Case :
+		i/p: [2,4,7,5,1,6,3]
+		o/p : max prod = 42
+			Pairs - (7,6) 
+
+54. WAP TO FIND THE PREFIX SUM ARRAY FOR THE GIVEN ARRAY ELEMENTS
+
+	
+	TEST CASE 1 : 
+		I/P: [2,4,7,5,1,6]
+		O/P: [2,6,13,18,19,25]
+
+
+
+
+======================(23/OCT/2025)=============================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
